@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>fsvorz ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:
+    radial-gradient(circle at top, #3a0000 0%, #0b0b0b 45%, #000 100%);
+    color:white;
+    overflow-x:hidden;
+    font-family:'Montserrat',sans-serif;
+}
+
+/* FUNDO */
+
+.stars{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:url('https://i.imgur.com/YKY28eT.png');
+    animation:moveStars 120s linear infinite;
+    opacity:0.18;
+    z-index:-2;
+}
+
+@keyframes moveStars{
+    from{transform:translateY(0);}
+    to{transform:translateY(-2000px);}
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    position:relative;
+}
+
+.hero h1{
+    font-size:5rem;
+    font-family:'Cinzel', serif;
+    color:#ff2e63;
+    text-shadow:
+    0 0 10px #ff2e63,
+    0 0 20px #ff2e63,
+    0 0 40px #ff2e63;
+    margin-bottom:20px;
+    animation:pulse 3s infinite;
+}
+
+.hero p{
+    max-width:800px;
+    line-height:1.8;
+    font-size:1.2rem;
+    color:#ddd;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.03);}
+    100%{transform:scale(1);}
+}
+
+/* LINHA */
+
+.line{
+    width:80%;
+    height:2px;
+    margin:60px auto;
+    background:linear-gradient(to right, transparent, #ff2e63, transparent);
+}
+
+/* CARDS */
+
+.section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:50px;
+    color:#ff4d6d;
+    font-family:'Cinzel', serif;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    padding:35px;
+    transition:0.4s;
+    box-shadow:0 0 20px rgba(255,0,80,0.15);
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+    box-shadow:0 0 35px rgba(255,0,80,0.45);
+}
+
+.card h3{
+    color:#ff2e63;
+    margin-bottom:20px;
+    font-size:1.5rem;
+}
+
+.card p{
+    color:#ddd;
+    line-height:1.7;
+}
+
+/* FRASE */
+
+.quote{
+    padding:120px 10%;
+    text-align:center;
+}
+
+.quote h2{
+    font-size:3rem;
+    line-height:1.5;
+    color:#fff;
+    text-shadow:0 0 15px #ff2e63;
+    font-family:'Cinzel', serif;
+}
+
+/* BOTÃO */
+
+.button-love{
+    margin-top:50px;
+    padding:18px 40px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(45deg,#ff004c,#ff5e78);
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 0 20px rgba(255,0,80,0.5);
+}
+
+.button-love:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 40px rgba(255,0,80,0.8);
+}
+
+/* HEARTS */
+
+.heart{
+    position:fixed;
+    color:#ff2e63;
+    font-size:20px;
+    animation:fall linear forwards;
+    z-index:999;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh);
+        opacity:0;
+    }
+}
+
+/* FOOTER */
+
+footer{
+    padding:40px;
+    text-align:center;
+    color:#999;
+    font-size:0.9rem;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .quote h2{
+        font-size:2rem;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<section class="hero">
+
+    <h1>fsvorz ❤️</h1>
+
+    <p>
+        Entre bilhões de pessoas nesse mundo caótico,
+        foi você que virou meu lugar favorito.
+        Meu caos favorito.
+        Minha música favorita.
+        Minha paz favorita.
+    </p>
+
+    <button class="button-love" onclick="showLove()">
+        Clique aqui ❤️
+    </button>
+
+</section>
+
+<div class="line"></div>
+
+<section class="section">
+
+    <h2 class="section-title">Por Que Você É Inesquecível</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Seu Jeito</h3>
+            <p>
+                Tem algo em você que desmonta qualquer versão ruim do meu dia.
+                Seu sorriso parece ter sido feito pra acabar com qualquer escuridão.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Sua Presença</h3>
+            <p>
+                Mesmo quando tudo parece pesado,
+                você transforma o ambiente inteiro só por existir.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Nosso Amor</h3>
+            <p>
+                Não é comum.
+                Não é fraco.
+                Não é passageiro.
+                É intenso, verdadeiro e absurdo.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="line"></div>
+
+<section class="quote">
+
+    <h2>
+        "Se existir vida depois dessa,<br>
+        eu procuraria você de novo."
+    </h2>
+
+</section>
+
+<div class="line"></div>
+
+<section class="section">
+
+    <h2 class="section-title">Carta Pra Você</h2>
+
+    <div class="card">
+
+        <p style="font-size:1.1rem; line-height:2;">
+            Eu não quero um amor comum.<br><br>
+
+            Quero aquele amor que vira memória eterna.<br>
+            O tipo de conexão que atravessa tempo, caos e distância.<br><br>
+
+            E honestamente?<br>
+            Quando penso em tudo isso... penso em você.<br><br>
+
+            Porque você não virou só alguém importante.<br>
+            Você virou parte da minha alma.<br><br>
+
+            E se um dia perguntarem qual foi a coisa mais bonita
+            que aconteceu na minha vida...<br><br>
+
+            a resposta vai continuar sendo você.
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    Feito com amor, intensidade e coração.
+</footer>
+
+<script>
+
+function showLove(){
+
+    alert("Você é a melhor parte da minha vida ❤️");
+
+}
+
+function createHeart(){
+
+    const heart = document.createElement('div');
+
+    heart.classList.add('heart');
+
+    heart.innerHTML = '❤';
+
+    heart.style.left = Math.random() * 100 + 'vw';
+
+    heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+
+    heart.style.fontSize = (Math.random() * 25 + 15) + 'px';
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+
+}
+
+setInterval(createHeart, 250);
+
+</script>
+
+</body>
+</html>
